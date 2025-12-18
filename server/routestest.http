@@ -1,0 +1,50 @@
+# GET http://localhost:3100/auth/blah
+# Content-Type: application/json
+
+# POST http://localhost:3300/auth/register
+# Content-Type: application/json
+
+# {
+#     "username":"rob2",
+#     "password":"rob"
+# }
+
+# POST http://localhost:3300/auth/login
+# Content-Type: application/json
+
+# {
+#     "username":"jeff",
+#     "password":"jeff"
+# }
+
+
+# POST http://localhost:3300/recipes
+# Content-Type: application/json
+
+# {
+#     "name":"pizzaz",
+#     "ingredients":["bread", "sauce", "pepperoni"],
+#     "instructions": "cook in oven",
+#     "imageUrl":"https://www.google.com/imgres?q=pizza&imgurl=https%3A%2F%2Fwww.foodandwine.com%2Fthmb%2FWd4lBRZz3X_8qBr69UOu2m7I2iw%3D%2F1500x0%2Ffilters%3Ano_upscale()%3Amax_bytes(150000)%3Astrip_icc()%2Fclassic-cheese-pizza-FT-RECIPE0422-31a2c938fc2546c9a07b7011658cfd05.jpg&imgrefurl=https%3A%2F%2Fwww.foodandwine.com%2Fclassic-cheese-pizza-6421445&docid=S5cBNkFjU2dZpM&tbnid=ZiJze8NWYgm1BM&vet=12ahUKEwinvvbR8dqMAxW8HzQIHcSxDxoQM3oECGYQAA..i&w=1500&h=1000&hcb=2&ved=2ahUKEwinvvbR8dqMAxW8HzQIHcSxDxoQM3oECGYQAA",
+#     "cookingTime":5,
+#     "userOwner":"67fe909c148578b51ed2f014"
+
+# }
+
+# GET http://localhost:3300/recipes
+# Content-Type: application/json
+
+
+# DELETE http://localhost:3100/auth/:userID/delete-recipe/:recipeID
+# DELETE http://localhost:3100/auth/67fe909c148578b51ed2f014/delete-recipe/67fec3347ee312372d9878c4
+# Content-Type: application/json
+
+
+# GET http://localhost:3300/recipes/69112924cccff13a2297bf3e
+# Content-Type: application/json
+
+GET http://localhost:3300/auth/testuser/690fc0765a488c68eead7ac3
+Content-Type: application/json
+
+# GET http://localhost:3300/recipes/test
+# Content-Type: application/json
